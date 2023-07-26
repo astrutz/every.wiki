@@ -1,0 +1,1 @@
+There should only be one page which contains a global header and footer inside `src/app`. Each app should be an own module, so it can be exported for it's corresponding route or even have it's own sub-router. These apps are stored in `module/`. Later on it might be nice to use subdomains for each app.
